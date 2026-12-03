@@ -1,6 +1,6 @@
 # Cam Ziny
 
-Software Engineer at **Epipelagic Ventures**.
+Software Engineer at **Porter**.
 
 Mostly working with TypeScript, React, and Next.js, but always trying new things.
 
